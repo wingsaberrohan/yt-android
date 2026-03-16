@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YT Downloader</string>
+    <string name="url_hint">Paste video or playlist URL</string>
+    <string name="paste">Paste</string>
+    <string name="download">Download</string>
+    <string name="format_audio_mp3">Audio (MP3)</string>
+    <string name="format_video_mp4">Video (MP4)</string>
+    <string name="status_label">Status</string>
+    <string name="pasted">Pasted from clipboard</string>
+    <string name="clipboard_empty">Clipboard is empty</string>
+    <string name="enter_url">Enter a URL</string>
+    <string name="invalid_url">URL must start with http:// or https://</string>
+    <string name="ready_to_download">Ready: %1$s</string>
+    <string name="placeholder_download">Download logic not yet implemented. Add your backend or library.</string>
+</resources>
